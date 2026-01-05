@@ -5,7 +5,7 @@ import './styles/App.css';
 
 
 function App() {
-  const [tarefas, setTarefas] = useState([]);
+  const [tarefas, setTarefas] = useState([]);//Inicilizar tarefas lendo o localStorage
 
   useEffect(() => {
     const tarefasSalvas = localStorage.getItem('tarefas');
