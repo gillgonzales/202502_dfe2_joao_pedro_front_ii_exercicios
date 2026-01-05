@@ -1,4 +1,4 @@
-import '../../styles/layout/Footer.css';
+import '../../styles/layout/footer.css';
 import '../../styles/responsive/mobile.css';
 import '../../styles/responsive/tablet.css';
 import '../../styles/responsive/desktop.css';
