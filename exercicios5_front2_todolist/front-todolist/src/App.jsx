@@ -15,7 +15,8 @@ function App() {
   }, []);
 
   useEffect(() => {
-    localStorage.setItem('tarefas', JSON.stringify(tarefas));
+    //Resolve, mas não é o ideal
+    tarefas?.length && localStorage.setItem('tarefas', JSON.stringify(tarefas));
   }, [tarefas]);
 
   const adicionarTarefa = (titulo) => {
